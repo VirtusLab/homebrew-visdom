@@ -1,28 +1,28 @@
 class Tracevault < Formula
   desc "CLI tool for AI code tracing and attribution"
   homepage "https://github.com/VirtusLab/visdom-ai-tracing-cli"
-  version "0.29.11"
+  version "0.29.12"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.11/tracevault-v0.29.11-aarch64-apple-darwin.tar.gz"
-      sha256 "7688d37ebcacef721bc79b28ccb0cbdc12a6974fac6a27b47b3e39338e7ab9fe"
+      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.12/tracevault-v0.29.12-aarch64-apple-darwin.tar.gz"
+      sha256 "290a2d215741f7f625f014b60bcd86c3e066ceb70854b128c9554b336bad1203"
     end
     on_intel do
-      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.11/tracevault-v0.29.11-x86_64-apple-darwin.tar.gz"
-      sha256 "e6caf91e654c031e27c03b401186a6e7a836560c3a2dec1e474088d5b642ccb0"
+      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.12/tracevault-v0.29.12-x86_64-apple-darwin.tar.gz"
+      sha256 "31a6d6da11ec26e444ae4f20f86021c23123ada32bb24e4b9f0cf99783242086"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.11/tracevault-v0.29.11-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c5655ccc337d501934dd9de44ec56789a115f60cb06bc4237f8fd59d9e86bdef"
+      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.12/tracevault-v0.29.12-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b075b6a796b72af6a73d557b0bbcb7ea5d36d8b3788dbd81b9727f5a2535d682"
     end
     on_intel do
-      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.11/tracevault-v0.29.11-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "03b89a4efd67cac70f2b5b199de4a84e5657b5308b105952637e0d529f2ea701"
+      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.12/tracevault-v0.29.12-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6385f0060789be1df022e2305fb6bff00fcb9cf76e08e01b5b809ee2a744164e"
     end
   end
 
