@@ -1,28 +1,28 @@
 class Visdom < Formula
   desc "Developer CLI for the Visdom suite"
   homepage "https://github.com/VirtusLab/visdom-ai-tracing-cli"
-  version "1.8.0"
+  version "1.8.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.15/tracevault-v0.29.15-aarch64-apple-darwin.tar.gz"
-      sha256 "c435f60b1578b8e81489534c1d29f63d45f154e40f0910308b2ab06cb981f7af"
+      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.16/tracevault-v0.29.16-aarch64-apple-darwin.tar.gz"
+      sha256 "9f9b293e3fdd0662e5b3fce7efaf7cbacf1bda22301bd2520d2b5b9d206ca09f"
     end
     on_intel do
-      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.15/tracevault-v0.29.15-x86_64-apple-darwin.tar.gz"
-      sha256 "b5017ab46c02d7a118aeae94834c9be6fbe60d90d567feb9707682105b0fffa0"
+      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.16/tracevault-v0.29.16-x86_64-apple-darwin.tar.gz"
+      sha256 "a1079f0213c09dedbd01d6790fd55cda2292a88fe46236c7fe67c18085a84993"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.15/tracevault-v0.29.15-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "af88412279290ce5d398b70362d1bde8e177c444f886cb7be1340714c3f8541a"
+      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.16/tracevault-v0.29.16-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "01325443bd677534628c0ec99ca96e2793e3fe786fcd96dc33ac90e9a4db1f62"
     end
     on_intel do
-      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.15/tracevault-v0.29.15-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6bf17c9b39b7e30d8e3021122d0690b39d5fb9eac9d1efa4ef26dd079292f6d9"
+      url "https://github.com/VirtusLab/visdom-ai-tracing-cli/releases/download/v0.29.16/tracevault-v0.29.16-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d3bbaa31749278fbe289f8caa1391006821375c29f51494a285b3793cf7f6802"
     end
   end
 
